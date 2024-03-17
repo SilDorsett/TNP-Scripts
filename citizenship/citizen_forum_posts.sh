@@ -21,3 +21,5 @@ for profile in $cit_profile_list; do
    echo "Profile $profile has $num_messages"
    echo "$profile:$num_messages" >> $report_file
 done
+
+sed 's/:/\t/g' $report_file > /var/www/stanpit/citizen_tracking/cit_forum_lastpost.$TODAY.txt
